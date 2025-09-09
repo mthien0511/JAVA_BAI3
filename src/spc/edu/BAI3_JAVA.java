@@ -3,10 +3,7 @@
  * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
  */
 package spc.edu;
-
-import static java.time.Clock.system;
-import static java.time.InstantSource.system;
-
+import java.util.Scanner;
 /**
  *
  * @author Administrator
@@ -14,14 +11,13 @@ import static java.time.InstantSource.system;
 public class BAI3_JAVA {
     public static void main(String[] args) {
         System.out.println("chuong trinh tinh hieu 2 so");
-        scanner sc = new scanner(system.in);
+        Scanner sc = new Scanner(System.in);
         System.out.println("nhap so a");
-        int a = sc.nextint();
+        int a = sc.nextInt();
         System.out.println("nhap so b");
-        int b = sc.nextint();
+        int b = sc.nextInt();
         int hieu = a - b;
         System.out.println(a+"-"+ b + "=" + hieu);
-    
     
     }
 }
